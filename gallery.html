@@ -46,14 +46,6 @@
   <span class="links"><a href="index.html">Home</a><a href="chris.html">Telecrisis Chris</a><a href="pilots.html">Pilots</a><a href="revenge.html">Telecrisis Revenge</a><a href="classes.html">Classes</a><a href="emergence.html">Telecrisis Emergence</a><a href="gallery.html" class=on>Screenshots</a><a href="devlog.html">Devlog</a><a href="team.html">Team</a><a href="https://tsavagegames.itch.io/telecrisis-chris" target="_blank" rel="noopener">itch.io</a><a href="https://www.youtube.com/@SAVAGE-GAMES-LLC" target="_blank" rel="noopener">YouTube</a></span>
 </footer>
 <div class="lightbox" id="lb" role="dialog" aria-modal="true"><button aria-label="Close">✕</button><img alt=""><p></p></div>
-<script>
-const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
-const items=[...document.querySelectorAll('.gallery a')];let cur=0;
-function show(i){cur=(i+items.length)%items.length;li.src=items[cur].href;lp.textContent=items[cur].dataset.cap;lb.classList.add('open');}
-items.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();show(i);}));
-lb.addEventListener('click',e=>{if(e.target!==li)lb.classList.remove('open');});
-document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;
- if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);});
-</script>
+<script src="lightbox.js"></script>
 </body>
 </html>
