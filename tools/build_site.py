@@ -383,6 +383,16 @@ page("revenge.html", "Telecrisis Revenge · Awesome Squad",
 </section>
 
 <section>
+  <h2>Touchstones</h2>
+  <p class="muted">Three games shaped what Revenge is aiming for.</p>
+  <div class="grid">
+    <div class="card"><h3>Paper Mario</h3><p>Every attack and every block is a timed input you can get better at. The crowd watches you fight, and playing well wins them over, which is where Broadcast Hype comes from.</p></div>
+    <div class="card"><h3>Gladius</h3><p>A team of fighters works its way up through tournament circuits, town by town, learning new styles and earning a name in front of the crowd.</p></div>
+    <div class="card"><h3>Valkyria Chronicles</h3><p>A small squad you get attached to, a war story told through the people fighting it, and the sense that winning costs something. The battlefield rewards cover, flanks and reading the enemy's moves, not just bigger numbers.</p></div>
+  </div>
+</section>
+
+<section>
   <div class="feature">
     <div>
       <h2>Beat the <span>odds</span></h2>
