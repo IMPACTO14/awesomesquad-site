@@ -4,7 +4,7 @@
       "desc": "Dust-bowl arenas on the Federation's edge, where nobody asks who is signing up. The Rim Governor sponsors the league and receives its champions in person.",
       "hi": 10,
       "lo": 1,
-      "matches": 11,
+      "matches": 12,
       "name": "The Rim League",
       "outpost": "Drifter's Dock"
     },
@@ -12,7 +12,7 @@
       "desc": "Refinery-moon arenas bankrolled by the Fuel Baron, who owns every tanker the Federation flies. His circuit, his rules, his box seat.",
       "hi": 20,
       "lo": 10,
-      "matches": 11,
+      "matches": 12,
       "name": "The Kessrow Circuit",
       "outpost": "Smuggler's Burrow"
     },
@@ -20,7 +20,7 @@
       "desc": "Military games held in the shipyards to entertain the fleet. The Fleet Marshal awards the medals personally.",
       "hi": 30,
       "lo": 20,
-      "matches": 11,
+      "matches": 12,
       "name": "The Halcyon Games",
       "outpost": "Breakers' Yard"
     },
@@ -28,7 +28,7 @@
       "desc": "The Crown Ring, the great arena station at the heart of the Federation. The High Chancellor crowns the champions, and keeps the keys to the prison where the pilots are held.",
       "hi": 40,
       "lo": 30,
-      "matches": 11,
+      "matches": 12,
       "name": "The Core Championship",
       "outpost": "Hollow Asteroid Camp"
     }
@@ -399,5 +399,5 @@
       "name": "Path Trace"
     }
   ],
-  "version": "0.16.3"
+  "version": "0.17.0"
 }

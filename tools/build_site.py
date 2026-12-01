@@ -571,6 +571,19 @@ page("devlog.html", "Devlog · Awesome Squad",
   <h2>Telecrisis <span>Revenge</span></h2>
 
   <article class="card post">
+    <div class="date">December 1, 2026 · v0.17.0</div>
+    <h3>Read the room</h3>
+    <ul>
+      <li><strong>Enemy intents:</strong> every enemy now shows where it will step and which fighter it will hit, with a tag for the kind of strike coming: its technique, a combo, a delayed strike or a feint. Move out of reach, block with a Vanguard, or take it out first. Press I to hide them.</li>
+      <li><strong>Strikes you can hear:</strong> a low hum while a delayed strike winds up, a sharp swish when a strike really swings, a dull thunk on a feint's fake stop, and a double tick on each combo hit.</li>
+      <li><strong>Match grades:</strong> every win is graded S to D on your strikes, your guards and how many fighters are still standing. Never on speed.</li>
+      <li><strong>Leave no one behind:</strong> a knocked-out fighter leaves a marker where they fell. Get a teammate to them before the match ends and they're carried off with no injury.</li>
+      <li><strong>Personal matches:</strong> Savage, Weber, Marg and Byran each get a fight of their own, one per circuit. Win it and that fighter earns a bond that's theirs alone.</li>
+      <li><strong>Team boost:</strong> step onto a teammate and they launch you up to two tiles on, over enemies and onto higher ground.</li>
+    </ul>
+  </article>
+
+  <article class="card post">
     <div class="date">December 1, 2026 · v0.16.3</div>
     <h3>A delayed strike you can actually block</h3>
     <ul>
