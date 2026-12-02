@@ -571,6 +571,19 @@ page("devlog.html", "Devlog · Awesome Squad",
   <h2>Telecrisis <span>Revenge</span></h2>
 
   <article class="card post">
+    <div class="date">December 1, 2026 · v0.18.1</div>
+    <h3>Arenas with edges, fights that last</h3>
+    <ul>
+      <li><strong>Longer fights:</strong> nobody goes down in one or two hits any more. An enemy takes three or four solid hits, and your fighters can take four or five, so positioning and guarding matter.</li>
+      <li><strong>Shaped arenas:</strong> four new arenas inspired by Gladius: the Round Pit, the Catwalks, the Ring and the Dais, with a raised centre platform.</li>
+      <li><strong>Ring-outs:</strong> knock a fighter off the edge or into a shaft and they're out of the match. That goes for your team too, so watch your footing.</li>
+      <li><strong>Smoke and cover:</strong> fighters in smoke can only be hit from close up, barricades crack and break, and the new Brace action halves the damage you take behind cover.</li>
+      <li><strong>Capture consoles:</strong> hold a console at the end of a round and your whole side gains extra energy. The Federation will fight you for them.</li>
+      <li><strong>Fight your level:</strong> matches up to three levels above your team are fair game. Four or more and the Federation is Outclassed, with four times the health and attack, and the briefing warns you before you go in.</li>
+    </ul>
+  </article>
+
+  <article class="card post">
     <div class="date">December 1, 2026 · v0.17.2</div>
     <h3>One trilogy, one feel</h3>
     <ul>
