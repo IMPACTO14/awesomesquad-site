@@ -72,7 +72,7 @@
       "mastery_desc": "a normal guard against an adjacent attacker also counters for half",
       "move": 4,
       "name": "Brawler",
-      "passive_desc": "parry counters hit twice as hard",
+      "passive_desc": "a Perfect Guard against an adjacent attacker counters for half",
       "passive_name": "Counterpuncher",
       "role": "Hand-to-hand",
       "signature": "Counter Stance",
@@ -243,6 +243,109 @@
         "pistol"
       ],
       "weight": "light"
+    },
+    {
+      "armor": "light",
+      "atk": 5,
+      "def": 1,
+      "desc": "A decommissioned arena drone that rewrote its own orders. Hovers over shafts and can't be knocked off the deck.",
+      "dodge": 0.08,
+      "hp": 15,
+      "id": "stray_drone",
+      "mastery": "",
+      "mastery_desc": "",
+      "move": 5,
+      "name": "Stray Drone",
+      "passive_desc": "hovers: can't be knocked back, pulled or rung out",
+      "passive_name": "Hover Rig",
+      "role": "Rogue Drone",
+      "signature": "Arc Relay",
+      "signature_cost": 2,
+      "signature_desc": "A crackling zap at range 1-3 that arcs into enemies next to the target (half damage) and jams them.",
+      "spd": 8,
+      "trial": "",
+      "weapons": [
+        "pistol",
+        "tool"
+      ],
+      "weight": "light"
+    },
+    {
+      "armor": "heavy",
+      "atk": 5,
+      "def": 3,
+      "desc": "A vacuum-hardy beast bred to guard the prison's lower decks. Slow, enormous, and loyal to whoever cut its chains.",
+      "dodge": 0.0,
+      "hp": 30,
+      "id": "hullback",
+      "mastery": "",
+      "mastery_desc": "",
+      "move": 3,
+      "name": "Hullback",
+      "passive_desc": "+3 defense, and +20% damage below half HP",
+      "passive_name": "Thick Hide",
+      "role": "Void Beast",
+      "signature": "Maul",
+      "signature_cost": 2,
+      "signature_desc": "A crushing swipe that throws the target back a tile. Near an edge, that can mean off the deck.",
+      "spd": 2,
+      "trial": "",
+      "weapons": [
+        "fist"
+      ],
+      "weight": "heavy"
+    },
+    {
+      "armor": "medium",
+      "atk": 5,
+      "def": 1,
+      "desc": "A Federation lieutenant who forged the pilots' logs, and has regretted it ever since. Knows every override code they use.",
+      "dodge": 0.06,
+      "hp": 18,
+      "id": "defector",
+      "mastery": "",
+      "mastery_desc": "",
+      "move": 4,
+      "name": "Defector",
+      "passive_desc": "+1 energy a turn",
+      "passive_name": "Federation Drills",
+      "role": "Turncoat",
+      "signature": "Countermand",
+      "signature_cost": 2,
+      "signature_desc": "A shot at range 2-4 behind Federation override codes: pins the target and leaves it exposed.",
+      "spd": 6,
+      "trial": "",
+      "weapons": [
+        "pistol",
+        "rifle"
+      ],
+      "weight": "medium"
+    },
+    {
+      "armor": "medium",
+      "atk": 4,
+      "def": 1,
+      "desc": "The Long Shot's original ground-crew chief, who fuelled the pilots' ships the night they flew out. Patches people like she patched hulls.",
+      "dodge": 0.04,
+      "hp": 19,
+      "id": "crew_chief",
+      "mastery": "",
+      "mastery_desc": "",
+      "move": 4,
+      "name": "Crew Chief",
+      "passive_desc": "+4 to heals, and +10% damage per level above the target",
+      "passive_name": "Seen It All",
+      "role": "Old Hand",
+      "signature": "Field Refit",
+      "signature_cost": 2,
+      "signature_desc": "A fast, practised patch job on a teammate: a big heal for a little energy.",
+      "spd": 5,
+      "trial": "",
+      "weapons": [
+        "tool",
+        "kit"
+      ],
+      "weight": "medium"
     }
   ],
   "counts": {
@@ -251,7 +354,7 @@
     "layouts": 13,
     "rares": 16,
     "supplies": 6,
-    "techniques": 66,
+    "techniques": 70,
     "weapons": 54
   },
   "intro": [
@@ -399,5 +502,5 @@
       "name": "Path Trace"
     }
   ],
-  "version": "0.18.1"
+  "version": "0.19.0"
 }
