@@ -522,7 +522,8 @@ RV_SHOTS = [("rv-big", "A big arena, turned 45 degrees"),
             ("rv-placement", "Placing the team before a cup match"),
             ("rv-flat", "Flat view on the Refinery Floor"),
             ("rv-map", "The sector map: four circuits"),
-            ("rv-quarters", "Team quarters: classes, training and gear"),
+            ("rv-quarters", "Team quarters: each fighter on a plinth, wearing their gear"),
+            ("rv-skills", "Skills: watch a technique, then try its bar"),
             ("rv-store", "The store, with gear comparisons"),
             ("rv-briefing", "Match briefing: rules, rewards and the line-up"),
             ("rv-training", "Training Grounds: the Lock-On drill"),
@@ -571,6 +572,17 @@ page("devlog.html", "Devlog · Awesome Squad",
 
 <section id="revenge">
   <h2>Telecrisis <span>Revenge</span></h2>
+
+  <article class="card post">
+    <div class="date">December 3, 2026 · v0.22.0</div>
+    <h3>Your fighters, wearing what you give them</h3>
+    <ul>
+      <li><strong>Gear you can see:</strong> every fighter now carries their actual weapon and wears their armor, from a light jacket to full plating, edged in the colour of its Mk tier.</li>
+      <li><strong>The team sheet:</strong> each fighter stands on a lit, turning plinth with their weapon, armor and accessory beside them. Point at a slot and that piece lights up; point at a stat and see what the next point changes.</li>
+      <li><strong>Watch a technique:</strong> pick one and your fighter performs it on a training dummy, then try its timing bar with nothing at stake.</li>
+      <li><strong>Cleaner figures:</strong> shading, smooth edges, arms and faces across the whole game.</li>
+    </ul>
+  </article>
 
   <article class="card post">
     <div class="date">December 3, 2026 · v0.21.0</div>
