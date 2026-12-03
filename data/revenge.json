@@ -351,7 +351,7 @@
   "counts": {
     "accessories": 46,
     "armor": 21,
-    "layouts": 13,
+    "layouts": 17,
     "rares": 16,
     "supplies": 6,
     "techniques": 70,
@@ -502,5 +502,5 @@
       "name": "Path Trace"
     }
   ],
-  "version": "0.19.0"
+  "version": "0.21.0"
 }
