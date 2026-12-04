@@ -574,6 +574,16 @@ page("devlog.html", "Devlog · Awesome Squad",
   <h2>Telecrisis <span>Revenge</span></h2>
 
   <article class="card post">
+    <div class="date">December 4, 2026 · v0.22.1</div>
+    <h3>A night of button mashing</h3>
+    <ul>
+      <li><strong>Stress tested:</strong> over a thousand battles and dozens of menu sessions played with deliberately chaotic input, looking for ways to break the game. Nothing broke.</li>
+      <li><strong>Every fighter takes the field:</strong> fixed a rare start layout on the Catwalks, Ring Shaft and Round Pit arenas that could leave your team without anywhere to stand.</li>
+      <li><strong>Smoother ship screen:</strong> fixed a hiccup when leaving the ship screen at just the wrong moment.</li>
+    </ul>
+  </article>
+
+  <article class="card post">
     <div class="date">December 3, 2026 · v0.22.0</div>
     <h3>Your fighters, wearing what you give them</h3>
     <ul>
