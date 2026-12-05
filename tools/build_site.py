@@ -465,6 +465,7 @@ page("revenge.html", "Telecrisis Revenge · Awesome Squad",
     <div class="card"><h3>Story / Standard / Hard</h3><p>Enemy strength you can switch at any time. Standard is tuned so an average player loses now and then.</p></div>
     <div class="card"><h3>Relaxed timing</h3><p>Bigger zones and more time on every input, for anyone who wants the tactics without the pressure.</p></div>
     <div class="card"><h3>Open Arena</h3><p>Free-play bouts against opponents at your level. Pick the arena, the odds and the team size.</p></div>
+    <div class="card"><h3>Battle speed</h3><p>Play moves and animations at normal, double or quadruple speed; the timing bars always stay at normal speed. Quit mid-match and pick it up again later.</p></div>
     <div class="card"><h3>Controller or mouse</h3><p>Every screen works with just a gamepad, from the first menu to the last match, as well as with a mouse or touch.</p></div>
   </div>
 </section>
@@ -519,6 +520,7 @@ RV_SHOTS = [("rv-big", "A big arena, turned 45 degrees"),
             ("rv-attack", "Lining up a Sweep Bar strike"),
             ("rv-crit", "A Critical lands"),
             ("rv-guard", "Guarding an Officer's strike: guard toward the attacker"),
+            ("rv-victory", "Victory: the grade and the match highlights"),
             ("rv-battle", "Squared up: range outlines and the attack preview"),
             ("rv-placement", "Placing the team before a cup match"),
             ("rv-flat", "Flat view on the Refinery Floor"),
@@ -573,6 +575,18 @@ page("devlog.html", "Devlog · Awesome Squad",
 
 <section id="revenge">
   <h2>Telecrisis <span>Revenge</span></h2>
+
+  <article class="card post">
+    <div class="date">December 5, 2026 · v0.23.0</div>
+    <h3>Faster fights, and a crowd to play to</h3>
+    <ul>
+      <li><strong>Battle speed:</strong> play moves and animations at double or quadruple speed. Your timing bars always stay at normal speed.</li>
+      <li><strong>Pick up where you left off:</strong> quit in the middle of a match and the ship offers to resume it from the start of that round.</li>
+      <li><strong>Match highlights:</strong> the victory screen stamps your grade and shows the biggest hit, your best guard run, Criticals and the crowd's peak. The ladder counts your S grades in each circuit.</li>
+      <li><strong>A helping hand:</strong> lose the same match twice and one press takes you to side bouts, turns on Relaxed timing or eases the enemy strength.</li>
+      <li><strong>A livelier arena:</strong> sparks, flashes and dust in battle, Criticals that land with a jolt, a crowd in the stands that cheers you on, detailed deck plating, and a colour for each circuit.</li>
+    </ul>
+  </article>
 
   <article class="card post">
     <div class="date">December 4, 2026 · v0.22.1</div>
