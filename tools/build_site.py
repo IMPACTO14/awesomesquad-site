@@ -29,7 +29,15 @@ story = "".join(f'<div class="card"><h3>{E(c["title"])}</h3>' + "".join(f"<p>{E(
                 for c in RV["intro"])
 circuits = "".join(f'<tr><td><strong>{E(a["name"])}</strong><br><span class="small muted">Outpost: {E(a["outpost"])}</span></td>'
                    f'<td class="muted">{E(a["desc"])}</td><td>{a["lo"]}–{a["hi"]}</td></tr>' for a in RV["areas"])
-inputs = "".join(f'<li>{E(st["name"])}<b>{E(st["help"].split(".")[0])}</b></li>' for st in RV["styles"])
+def _input_detail(st):
+    d = st["help"]
+    w, t = st.get("weapons", 0), st.get("techs", [])
+    if w:
+        d += f' The basic strike of {w} weapon{"s" if w != 1 else ""}.'
+    if t:
+        d += f' Used by {"techniques such as " if len(t) > 3 else ("the techniques " if len(t) > 1 else "the technique ")}{", ".join(t[:3]) if len(t) != 2 else " and ".join(t)}.'
+    return d
+inputs = "".join(f'<li data-detail="{E(_input_detail(st))}">{E(st["name"])}<b>{E(st["help"].split(".")[0])}</b></li>' for st in RV["styles"])
 
 # ---- Classes page ----
 WEIGHT_COL = {"heavy": "#ff4d5e", "medium": "#f2c14e", "light": "#3fd6ff"}

@@ -384,122 +384,251 @@
     {
       "help": "Stop the moving cursor inside the zone.",
       "id": "sweep",
-      "name": "Sweep Bar"
+      "name": "Sweep Bar",
+      "techs": [
+        "Piston Jab",
+        "Hamstring",
+        "Scatter Blast"
+      ],
+      "weapons": 4
     },
     {
       "help": "Up to 3 quick sweeps. A miss ends the chain.",
       "id": "chain",
-      "name": "Chain Strikes"
+      "name": "Chain Strikes",
+      "techs": [
+        "Flurry",
+        "Double Tap",
+        "Double Shot",
+        "Fan the Hammer",
+        "Thousand Cuts",
+        "Ricochet"
+      ],
+      "weapons": 5
     },
     {
       "help": "Enter the shown arrows before time runs out.",
       "id": "combo",
-      "name": "Button Combo"
+      "name": "Button Combo",
+      "techs": [],
+      "weapons": 3
     },
     {
       "help": "Memorise the arrows, then enter them once hidden.",
       "id": "memory",
-      "name": "Memory Combo"
+      "name": "Memory Combo",
+      "techs": [
+        "Jam"
+      ],
+      "weapons": 3
     },
     {
       "help": "Hold, then release inside the zone. Don't overfill.",
       "id": "hold",
-      "name": "Hold & Release"
+      "name": "Hold & Release",
+      "techs": [
+        "Dazer Round",
+        "Countermand",
+        "Flashbang",
+        "Impale"
+      ],
+      "weapons": 2
     },
     {
       "help": "Hold to charge through 3 levels. Too greedy fumbles.",
       "id": "charge",
-      "name": "Charge Tiers"
+      "name": "Charge Tiers",
+      "techs": [
+        "Haymaker",
+        "Overload Cut",
+        "Overhead Slam",
+        "Breach",
+        "Detonator",
+        "Bull Rush"
+      ],
+      "weapons": 5
     },
     {
       "help": "Hammer the button to fill the power bar.",
       "id": "mash",
-      "name": "Power Mash"
+      "name": "Power Mash",
+      "techs": [
+        "Ram",
+        "Crush",
+        "Maul",
+        "Shield Bash",
+        "Rifle Butt",
+        "Pistol Whip"
+      ],
+      "weapons": 4
     },
     {
       "help": "Alternate Left / Right to fill the power bar.",
       "id": "altmash",
-      "name": "Alternating Mash"
+      "name": "Alternating Mash",
+      "techs": [
+        "Shockwave"
+      ],
+      "weapons": 4
     },
     {
       "help": "Press on each beat as the cursor crosses it.",
       "id": "rhythm",
-      "name": "Rhythm Taps"
+      "name": "Rhythm Taps",
+      "techs": [
+        "Field Refit",
+        "Patch Up",
+        "Grand Finale"
+      ],
+      "weapons": 3
     },
     {
       "help": "Press when the shrinking ring meets the target.",
       "id": "ring",
-      "name": "Shrinking Ring"
+      "name": "Shrinking Ring",
+      "techs": [],
+      "weapons": 2
     },
     {
       "help": "Wait for DRAW!, then press as fast as you can. Too early misses.",
       "id": "quickdraw",
-      "name": "Quick Draw"
+      "name": "Quick Draw",
+      "techs": [
+        "Knife Throw",
+        "Dust Toss",
+        "Vault Strike"
+      ],
+      "weapons": 6
     },
     {
       "help": "Steer the crosshair (arrows / WASD / mouse) to stay on the drifting target.",
       "id": "lockon",
-      "name": "Lock-On"
+      "name": "Lock-On",
+      "techs": [
+        "Gravity Well",
+        "Piercing Shot",
+        "Arc Relay",
+        "Crippling Shot",
+        "Sedative Dart",
+        "Rail Lance"
+      ],
+      "weapons": 4
     },
     {
       "help": "Two cursors cross the bar at different speeds. Press when they line up.",
       "id": "twin",
-      "name": "Twin Sweep"
+      "name": "Twin Sweep",
+      "techs": [],
+      "weapons": 4
     },
     {
       "help": "Three beats tick, then go silent. Press on the next beat.",
       "id": "blind",
-      "name": "Blind Count"
+      "name": "Blind Count",
+      "techs": [
+        "Field Surgery",
+        "Mortar"
+      ],
+      "weapons": 1
     },
     {
       "help": "Press the arrows round in order (up, right, down, left) as fast as you can.",
       "id": "spin",
-      "name": "Spin Cycle"
+      "name": "Spin Cycle",
+      "techs": [
+        "Stim Wave"
+      ],
+      "weapons": 2
     },
     {
       "help": "Hold to push the needle up, let go to let it fall. Keep it in the moving band.",
       "id": "gauge",
-      "name": "Pressure Gauge"
+      "name": "Pressure Gauge",
+      "techs": [
+        "Arc Sweep",
+        "Siphon"
+      ],
+      "weapons": 2
     },
     {
       "help": "Fake tells flash first. Strike only on the real one, as fast as you can.",
       "id": "feint",
-      "name": "Feint"
+      "name": "Feint",
+      "techs": [
+        "Lunge",
+        "Fleche"
+      ],
+      "weapons": 0
     },
     {
       "help": "Each press adds a random 10-30% power. Stop when you like; over 100% fizzles.",
       "id": "luck",
-      "name": "Push Your Luck"
+      "name": "Push Your Luck",
+      "techs": [
+        "Overload",
+        "EMP Burst"
+      ],
+      "weapons": 0
     },
     {
       "help": "Press at the top of each swing to build momentum, then strike as it passes the bottom.",
       "id": "pendulum",
-      "name": "Pendulum"
+      "name": "Pendulum",
+      "techs": [
+        "Chain Hook",
+        "Bulwark Charge"
+      ],
+      "weapons": 0
     },
     {
       "help": "The shot takes a moment to land: fire before the target reaches the mark.",
       "id": "lead",
-      "name": "Lead the Target"
+      "name": "Lead the Target",
+      "techs": [
+        "Long Shot",
+        "Kill Zone",
+        "Harpoon"
+      ],
+      "weapons": 0
     },
     {
       "help": "Two bars, one per hand: Left stops the top one, Right the bottom. The worse hand counts.",
       "id": "dual",
-      "name": "Dual Wield"
+      "name": "Dual Wield",
+      "techs": [
+        "Trick Shot"
+      ],
+      "weapons": 0
     },
     {
       "help": "Hold to cook; the ticks speed up. Let go just before it blows.",
       "id": "fuse",
-      "name": "Cook the Fuse"
+      "name": "Cook the Fuse",
+      "techs": [
+        "Frag Lob",
+        "Incendiary Round",
+        "Carpet Bomb"
+      ],
+      "weapons": 0
     },
     {
       "help": "Mash to haul the rope in, but stop while BRACE flashes or you lose ground.",
       "id": "tug",
-      "name": "Tug of War"
+      "name": "Tug of War",
+      "techs": [
+        "Grapple Slam",
+        "Reel In"
+      ],
+      "weapons": 0
     },
     {
       "help": "Steer through the gates in order before time runs out.",
       "id": "trace",
-      "name": "Path Trace"
+      "name": "Path Trace",
+      "techs": [
+        "Garrote"
+      ],
+      "weapons": 0
     }
   ],
   "version": "0.27.1"
