@@ -63,6 +63,7 @@ for c in CLASSES:
 RV_SHOTS = [("rv-action", "Over the shoulder: the team steps out for a cup qualifier"),
             ("rv-action-aim", "A target picked: the light pillar, the ring and the attack preview"),
             ("rv-action-run", "Out of movement, with the enemy line ahead"),
+            ("rv-action-cover", "Behind a barricade: the readout says IN COVER"),
             ("rv-action-place", "Placing the team from above before the match"),
             ("rv-big", "Angled board view: a big arena, turned 45 degrees"),
             ("rv-mortar", "Pack tactics: a mortar marked on two fighters standing together"),
