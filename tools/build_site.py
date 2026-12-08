@@ -52,14 +52,18 @@ for c in CLASSES:
 
 # ---- Gallery: the Revenge screenshots (img/shots/<name>.jpg and <name>-sm.jpg, taken with the
 # Revenge repo's tools/sim/shot_site.gd.txt) ----
-RV_SHOTS = [("rv-big", "A big arena, turned 45 degrees"),
+RV_SHOTS = [("rv-action", "Over the shoulder: the team steps out for a cup qualifier"),
+            ("rv-action-aim", "A target picked: the light pillar, the ring and the attack preview"),
+            ("rv-action-run", "Out of movement, with the enemy line ahead"),
+            ("rv-action-place", "Placing the team from above before the match"),
+            ("rv-big", "Angled board view: a big arena, turned 45 degrees"),
             ("rv-mortar", "Pack tactics: a mortar marked on two fighters standing together"),
             ("rv-attack", "Lining up a Sweep Bar strike"),
             ("rv-crit", "A Critical lands"),
             ("rv-guard", "Guarding an Officer's strike: guard toward the attacker"),
             ("rv-victory", "Victory: the grade and the match highlights"),
-            ("rv-battle", "Squared up: range outlines and the attack preview"),
-            ("rv-placement", "Placing the team before a cup match"),
+            ("rv-battle", "Board view, squared up: range outlines and the attack preview"),
+            ("rv-placement", "Board view: placing the team before a cup match"),
             ("rv-flat", "Flat view on the Refinery Floor"),
             ("rv-map", "The sector map: four circuits"),
             ("rv-quarters", "Team quarters: each fighter on a plinth, wearing their gear"),
