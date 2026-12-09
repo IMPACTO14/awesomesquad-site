@@ -62,6 +62,7 @@ for c in CLASSES:
 # Revenge repo's tools/sim/shot_site.gd.txt) ----
 RV_SHOTS = [("rv-action", "Over the shoulder: the team steps out for a cup qualifier"),
             ("rv-action-aim", "A target picked: the light pillar, the ring and the attack preview"),
+            ("rv-aimed", "Aiming with LT: the crosshair turns red on the head for an aimed shot, +20%"),
             ("rv-attack", "Lining up a Sweep Bar strike"),
             ("rv-crit", "A Critical lands"),
             ("rv-guard", "Guarding an Officer's strike: guard toward the attacker"),

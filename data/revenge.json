@@ -349,11 +349,11 @@
     }
   ],
   "counts": {
-    "accessories": 46,
+    "accessories": 49,
     "armor": 21,
     "layouts": 17,
     "rares": 16,
-    "supplies": 6,
+    "supplies": 7,
     "techniques": 70,
     "weapons": 54
   },
@@ -631,5 +631,5 @@
       "weapons": 0
     }
   ],
-  "version": "0.30.0"
+  "version": "0.31.0"
 }
