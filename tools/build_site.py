@@ -60,7 +60,10 @@ for c in CLASSES:
 
 # ---- Gallery: the Revenge screenshots (img/shots/<name>.jpg and <name>-sm.jpg, taken with the
 # Revenge repo's tools/sim/shot_site.gd.txt) ----
-RV_SHOTS = [("rv-action", "Over the shoulder: the team steps out for a cup qualifier"),
+RV_SHOTS = [("rv-reticle", "The timing bar on the crosshair: the shot flies at the Trooper while the zone waits under the reticle"),
+            ("rv-guide", "The guided first match: a marker by cover, and a card for each step"),
+            ("rv-seethrough", "Marg stands in the line of sight, so she fades and the Trooper behind her shows through"),
+            ("rv-action", "Over the shoulder: the team steps out for a cup qualifier"),
             ("rv-action-aim", "A target picked: the light pillar, the ring and the attack preview"),
             ("rv-aimed", "Aiming with LT: the crosshair turns red on the head for an aimed shot, +20%"),
             ("rv-trenchworks", "The Trenchworks from the survey camera: three lanes, trench lines and a raised bunker"),
