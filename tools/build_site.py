@@ -60,9 +60,13 @@ for c in CLASSES:
 
 # ---- Gallery: the Revenge screenshots (img/shots/<name>.jpg and <name>-sm.jpg, taken with the
 # Revenge repo's tools/sim/shot_site.gd.txt) ----
-RV_SHOTS = [("rv-citadel", "The last circuit's arena: monoliths with breathing light strips, sandbags and lit platform edges"),
+RV_SHOTS = [("rv-refinery", "The refinery circuit: orange pressure tanks, drum clusters and magenta neon"),
+            ("rv-scrapyard", "The scrapyard circuit in hot pink and teal: loaded skips, rubble and stacked cargo pods"),
+            ("rv-drydock", "The drydock circuit in cyan: long pods, gantry frames and console banks"),
+            ("rv-citadel", "The last circuit's arena: violet bulkheads and consoles among monoliths with breathing light strips"),
+            ("rv-mapfigures", "The map view, with every fighter drawn from its real 3D figure, and the goal over the board"),
+            ("rv-machines", "The Federation's machines: the Juggernaut walker, the Arena Hound and the Drone, each animated"),
             ("rv-figures", "The team, rebuilt: faces, jointed limbs, and a different outline for every weapon"),
-            ("rv-scrapyard", "The first circuit's arena, with the new figures in the action view"),
             ("rv-threeway", "A three-way bout: the Void Wardens start on their own side, between your team (left) and the Federation (right)"),
             ("rv-reticle", "The timing bar on the crosshair: the shot flies at the Trooper while the zone waits under the reticle"),
             ("rv-guide", "The guided first match: a marker by cover, and a card for each step"),
