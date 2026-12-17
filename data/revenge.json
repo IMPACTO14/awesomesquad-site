@@ -312,7 +312,7 @@
       "role": "Turncoat",
       "signature": "Countermand",
       "signature_cost": 2,
-      "signature_desc": "A shot at range 2-4 behind Federation override codes: pins the target and leaves it exposed.",
+      "signature_desc": "A shot at range 2-6 behind Federation override codes: pins the target and leaves it exposed.",
       "spd": 6,
       "trial": "",
       "weapons": [
@@ -631,5 +631,5 @@
       "weapons": 0
     }
   ],
-  "version": "0.39.3"
+  "version": "0.40.0"
 }
