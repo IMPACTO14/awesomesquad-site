@@ -12,7 +12,7 @@
       "desc": "Refinery-moon arenas bankrolled by the Fuel Baron, who owns every tanker the Federation flies. His circuit, his rules, his box seat.",
       "hi": 20,
       "lo": 10,
-      "matches": 12,
+      "matches": 13,
       "name": "The Kessrow Circuit",
       "outpost": "Smuggler's Burrow"
     },
@@ -20,15 +20,15 @@
       "desc": "Military games held in the shipyards to entertain the fleet. The Fleet Marshal awards the medals personally.",
       "hi": 30,
       "lo": 20,
-      "matches": 12,
+      "matches": 13,
       "name": "The Halcyon Games",
       "outpost": "Breakers' Yard"
     },
     {
       "desc": "The Crown Ring, the great arena station at the heart of the Federation. The High Chancellor crowns the champions, and keeps the keys to the prison where the pilots are held.",
-      "hi": 40,
+      "hi": 46,
       "lo": 30,
-      "matches": 12,
+      "matches": 28,
       "name": "The Core Championship",
       "outpost": "Hollow Asteroid Camp"
     }
@@ -53,7 +53,7 @@
       "signature_cost": 2,
       "signature_desc": "Until your next turn, you and the allies next to you take half damage.",
       "spd": 3,
-      "trial": "Vanguard Trial: Hold the Line (The Rim League)",
+      "trial": "Vanguard Mastery: The Wall (The Core Championship)",
       "weapons": [
         "heavy",
         "blade"
@@ -79,7 +79,7 @@
       "signature_cost": 2,
       "signature_desc": "Until your next turn, hit back at every adjacent enemy that attacks you.",
       "spd": 5,
-      "trial": "Brawler Trial: Knuckle Pit (The Kessrow Circuit)",
+      "trial": "Brawler Mastery: Bare Knuckle (The Core Championship)",
       "weapons": [
         "fist",
         "heavy"
@@ -105,7 +105,7 @@
       "signature_cost": 2,
       "signature_desc": "Weapon strike that exposes the target and knocks it back.",
       "spd": 3,
-      "trial": "Breacher Trial: Armoured Wall (The Halcyon Games)",
+      "trial": "Breacher Mastery: Bring It Down (The Core Championship)",
       "weapons": [
         "heavy"
       ],
@@ -130,7 +130,7 @@
       "signature_cost": 2,
       "signature_desc": "Free action. This turn you can move through enemies and your next attack counts as from behind.",
       "spd": 8,
-      "trial": "Infiltrator Trial: Shadow Bout (The Core Championship)",
+      "trial": "Infiltrator Mastery: In and Out (The Core Championship)",
       "weapons": [
         "blade",
         "pistol",
@@ -157,7 +157,7 @@
       "signature_cost": 2,
       "signature_desc": "Light hit that suppresses the target: its next attack does half damage.",
       "spd": 6,
-      "trial": "Ranger Trial: High Ground (The Rim League)",
+      "trial": "Ranger Mastery: Long Sightlines (The Core Championship)",
       "weapons": [
         "pistol",
         "rifle",
@@ -184,7 +184,7 @@
       "signature_cost": 1,
       "signature_desc": "Free action, once a turn. The whole party deals 20% more damage to this enemy. You keep one mark at a time: marking another enemy moves it.",
       "spd": 5,
-      "trial": "Sniper Trial: Long Sight (The Halcyon Games)",
+      "trial": "Sniper Mastery: One Shot (The Core Championship)",
       "weapons": [
         "rifle",
         "pistol"
@@ -210,7 +210,7 @@
       "signature_cost": 4,
       "signature_desc": "Brings a knocked-out ally back beside you at 40% HP.",
       "spd": 5,
-      "trial": "Medic Trial: Long Odds (The Kessrow Circuit)",
+      "trial": "Medic Mastery: Triage (The Core Championship)",
       "weapons": [
         "kit",
         "pistol"
@@ -236,7 +236,7 @@
       "signature_cost": 1,
       "signature_desc": "Give an adjacent ally 2 energy.",
       "spd": 6,
-      "trial": "Technician Trial: Signal Jam (The Core Championship)",
+      "trial": "Technician Mastery: Dead Air (The Core Championship)",
       "weapons": [
         "tool",
         "kit",
@@ -631,5 +631,5 @@
       "weapons": 0
     }
   ],
-  "version": "0.41.0"
+  "version": "0.42.0"
 }
