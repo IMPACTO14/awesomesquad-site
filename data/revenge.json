@@ -17,7 +17,7 @@
       "outpost": "Smuggler's Burrow"
     },
     {
-      "desc": "Military games held in the shipyards to entertain the fleet. The Fleet Marshal awards the medals personally.",
+      "desc": "Military games in the shipyards to entertain the fleet. The Marshal personally grants medals.",
       "hi": 30,
       "lo": 20,
       "matches": 13,
@@ -184,7 +184,7 @@
       "signature_cost": 1,
       "signature_desc": "Free action, once per turn. The whole party deals +20% damage to marked enemies.",
       "spd": 5,
-      "trial": "Sniper Mastery: One Shot (The Core Championship)",
+      "trial": "Sniper Mastery: One Shot One Kill (The Core Championship)",
       "weapons": [
         "rifle",
         "pistol"
@@ -248,7 +248,7 @@
       "armor": "light",
       "atk": 5,
       "def": 1,
-      "desc": "A decommissioned arena drone that rewrote its own orders. Hovers over shafts and can't be knocked off the deck.",
+      "desc": "A decommissioned arena drone that rewrote its own protocol. Hovers over shafts and can't be knocked off the deck.",
       "dodge": 0.08,
       "hp": 15,
       "id": "stray_drone",
@@ -631,5 +631,5 @@
       "weapons": 0
     }
   ],
-  "version": "0.45.1"
+  "version": "0.45.4"
 }
